@@ -11,15 +11,6 @@ void display(){
 	cout<<"  ____|____"<<"_|_____"<<endl;
 	cout<<"      |    "<<" |    "<<endl;
 	cout<<"  "<<a[2][0]<<"   | "<<a[2][1]<<"   | "<<a[2][2]<<endl;
-
-//	cout<<"      | "<<"    |    "<<endl;
-//	cout<<"  ____|____"<<"_|____"<<endl;
-//	cout<<"      |    "<<" |    "<<endl;
-//	cout<<"      | "<<"    |    "<<endl;
-//	cout<<"  ____|____"<<"_|____"<<endl;
-//	cout<<"      |    "<<" |    "<<endl;
-//	cout<<"      | "<<"    |    "<<endl;
-	
 }
 void gridselection(){
 
